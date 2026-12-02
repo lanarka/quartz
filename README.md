@@ -174,3 +174,5 @@ On success, the VM prints `Loaded <N> bytes to RAM (data segment @
 ### Related repositories
 
 - Meteor - Programming language for Quartz   [Meteor](https://github.com/lanarka/meteor)
+
+- Quartz86   [Quartz86](https://github.com/lanarka/quartz86)
